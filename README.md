@@ -1,4 +1,15 @@
-# I-JEPA trên ImageNet-100: hướng dẫn chạy Kaggle
+# Học tự giám sát từ hình ảnh với I-JEPA
+
+## Thông tin học phần và nhóm
+
+- **Học phần:** Hệ thống thông minh
+- **Lớp học phần:** 22Nh10
+- **Tên đề tài:** Học tự giám sát từ hình ảnh với I-JEPA
+- **Thành viên:**
+  - Trần Minh Vũ — [@Vuugithub0523](https://github.com/Vuugithub0523)
+  - Trương Thế Sơn — [@theson2810](https://github.com/theson2810)
+
+## I-JEPA trên ImageNet-100: hướng dẫn chạy Kaggle
 
 Dự án gồm ba notebook tiền huấn luyện I-JEPA với ba chiến lược che ảnh và một notebook so sánh biểu diễn bằng linear probe. Các notebook có thể chạy độc lập trên Kaggle; chúng tự clone source I-JEPA chính thức khi bật Internet. Thư mục src/ và scripts/ hiện là khung cho phần triển khai tiếp theo, vì vậy **hãy chạy các notebook trong notebooks/, không chạy scripts/train.py**.
 
@@ -138,7 +149,11 @@ Notebook ghi kết quả vào:
 
 ## 7. Tiện ích chuẩn bị dữ liệu
 
-[data/dataset.md](data/dataset.md) mô tả định dạng kho nhị phân và các split của dataset. `data/prepare_data.py` thuộc quy trình cũ cho thư mục ảnh rời `train.X*`; không cần chạy file này với `imagenet100-224`, vì dataset mới đã có `.bin`, offset và CSV split sẵn.
+Thư mục [dataset/](dataset/) chứa [notebook xử lý dữ liệu](dataset/dataset_process.ipynb)
+và các CSV split trong [dataset/splits/](dataset/splits/). Notebook quét các shard
+ImageNet-100, tạo các split và đóng gói các ảnh thành dữ liệu nhị phân 224×224.
+Dataset đã xử lý và dùng để chạy các notebook Kaggle được lưu tại
+[trnminhv/imagenet100-224](https://www.kaggle.com/datasets/trnminhv/imagenet100-224).
 
 ## Tài liệu tham khảo
 
