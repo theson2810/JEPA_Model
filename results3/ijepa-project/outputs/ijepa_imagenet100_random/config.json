@@ -45,8 +45,8 @@
     "num_enc_masks": 1,
     "num_pred_masks": 1,
     "enc_mask_scale": [
-      0.4,
-      0.4
+      0.85,
+      1.0
     ],
     "pred_mask_scale": [
       0.6,
