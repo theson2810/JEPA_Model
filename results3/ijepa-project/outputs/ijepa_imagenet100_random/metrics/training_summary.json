@@ -1,0 +1,15 @@
+{
+  "experiment_name": "ijepa_imagenet100_random",
+  "strategy": "random",
+  "epochs_completed": 120,
+  "epochs_target": 120,
+  "final_train_loss": 0.10539019998880163,
+  "total_training_seconds": 36127.571873903275,
+  "effective_batch_size": 512,
+  "global_update": 30476,
+  "num_classes": 100,
+  "num_train_images": 130000,
+  "encoder_checkpoint": "/kaggle/working/ijepa-project/outputs/ijepa_imagenet100_random/checkpoints/encoder_final.pth",
+  "latest_checkpoint": "/kaggle/working/ijepa-project/outputs/ijepa_imagenet100_random/checkpoints/checkpoint_latest.pth",
+  "updated_at_unix": 1797041822.0433054
+}

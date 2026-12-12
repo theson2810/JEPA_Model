@@ -1,0 +1,6 @@
+results/ijepa-project/outputs/ijepa_imagenet100_multiblock/checkpoints/
+results2/ijepa-project/outputs/ijepa_imagenet100_multiblock/checkpoints/
+results3/ijepa-project/outputs/ijepa_imagenet100_multiblock/checkpoints/
+__pycache__
+*.pth
+*.zip

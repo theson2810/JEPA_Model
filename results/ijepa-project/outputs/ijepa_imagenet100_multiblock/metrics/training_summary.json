@@ -1,0 +1,15 @@
+{
+  "experiment_name": "ijepa_imagenet100_multiblock",
+  "strategy": "multiblock",
+  "epochs_completed": 120,
+  "epochs_target": 120,
+  "final_train_loss": 0.17309492387717607,
+  "total_training_seconds": 34999.675055742264,
+  "effective_batch_size": 512,
+  "global_update": 30473,
+  "num_classes": 100,
+  "num_train_images": 130000,
+  "encoder_checkpoint": "/kaggle/working/ijepa-project/outputs/ijepa_imagenet100_multiblock/checkpoints/encoder_final.pth",
+  "latest_checkpoint": "/kaggle/working/ijepa-project/outputs/ijepa_imagenet100_multiblock/checkpoints/checkpoint_latest.pth",
+  "updated_at_unix": 1797033095.4227238
+}
