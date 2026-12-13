@@ -4,7 +4,7 @@
 
 - **Học phần:** Hệ thống thông minh
 - **Lớp học phần:** 22Nh10
-- **Tên đề tài:** Học tự giám sát từ hình ảnh với I-JEPA
+- **Tên đề tài:** Học tự giám sát từ hình ảnh với I-JEPA ( Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture )
 - **Thành viên:**
   - Trần Minh Vũ — [@Vuugithub0523](https://github.com/Vuugithub0523)
   - Trương Thế Sơn — [@theson2810](https://github.com/theson2810)
