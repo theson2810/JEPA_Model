@@ -22,7 +22,7 @@
   "color_jitter_strength": 0.0,
   "use_color_distortion": false,
   "use_gaussian_blur": false,
-  "use_horizontal_flip": true,
+  "use_horizontal_flip": false,
   "start_lr": 0.0002,
   "learning_rate": 0.001,
   "final_lr": 1e-06,
