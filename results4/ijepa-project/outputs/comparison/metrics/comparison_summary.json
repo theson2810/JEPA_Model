@@ -106,9 +106,9 @@
     "n02077923"
   ],
   "runs": {
-    "multiblock": "/kaggle/input/notebooks/xifangnos/01-ijepa-multiblock/ijepa-project/outputs/ijepa_imagenet100_multiblock",
+    "multiblock": "/kaggle/input/notebooks/xifangnos/01-ijepa-multiblockbeb3470143/ijepa-project/outputs/ijepa_imagenet100_multiblock",
     "block": "/kaggle/input/notebooks/trnminhv/jepatrain-block/ijepa-project/outputs/ijepa_imagenet100_block",
-    "random": "/kaggle/input/notebooks/phcnguyn2/03-ijepa-random/ijepa-project/outputs/ijepa_imagenet100_random"
+    "random": "/kaggle/input/notebooks/phcnguyn2/03-ijepa-random69cf4ecaa9/ijepa-project/outputs/ijepa_imagenet100_random"
   },
   "probe": {
     "optimizer": "SGD momentum 0.9",
